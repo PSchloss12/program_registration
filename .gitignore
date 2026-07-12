@@ -1,0 +1,11 @@
+.env
+.github
+docs/
+deploy/
+node_modules/
+*temp*
+.copilot-tracking
+.next/
+.vscode/
+app/
+ui/

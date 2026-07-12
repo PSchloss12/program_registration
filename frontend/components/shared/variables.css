@@ -1,0 +1,144 @@
+/* ============================================================
+   Event Sign-Up Platform — Design Tokens
+   variables.css
+
+   Typefaces
+   - Display / headings : Lora (Google Fonts, serif)
+   - UI / body          : DM Sans (Google Fonts, sans-serif)
+   Import both in your root layout:
+   @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap');
+   ============================================================ */
+
+:root {
+
+  /* ----------------------------------------------------------
+     Typography
+  ---------------------------------------------------------- */
+  --font-display : 'Lora', Georgia, serif;
+  --font-ui      : 'DM Sans', system-ui, sans-serif;
+  --font-mono    : 'JetBrains Mono', 'Fira Code', monospace;
+
+  --text-xs   : 0.75rem;    /*  12px */
+  --text-sm   : 0.875rem;   /*  14px */
+  --text-base : 1rem;       /*  16px */
+  --text-md   : 1.125rem;   /*  18px */
+  --text-lg   : 1.25rem;    /*  20px */
+  --text-xl   : 1.5rem;     /*  24px */
+  --text-2xl  : 1.875rem;   /*  30px */
+  --text-3xl  : 2.25rem;    /*  36px */
+  --text-4xl  : 3rem;       /*  48px */
+
+  --weight-regular  : 400;
+  --weight-medium   : 500;
+  --weight-semibold : 600;
+
+  --leading-tight   : 1.25;
+  --leading-snug    : 1.4;
+  --leading-normal  : 1.6;
+  --leading-relaxed : 1.75;
+
+  --tracking-tight  : -0.02em;
+  --tracking-normal :  0em;
+  --tracking-wide   :  0.04em;
+  --tracking-wider  :  0.08em;
+
+
+  /* ----------------------------------------------------------
+     Color Palette — light mode
+     Primary   : Deep teal    — trust, clarity, action
+     Accent    : Warm amber   — energy, highlights, CTAs
+     Neutral   : Warm gray    — surfaces, borders, text
+     Semantic  : Success / warning / danger / info
+  ---------------------------------------------------------- */
+
+  /* Teal ramp */
+  --teal-50  : #edf7f6;
+  --teal-100 : #cceae6;
+  --teal-200 : #99d4cc;
+  --teal-300 : #5fb8ad;
+  --teal-400 : #2e9d91;
+  --teal-500 : #1a8277;   /* primary action */
+  --teal-600 : #136860;
+  --teal-700 : #0e4f49;
+  --teal-800 : #093632;
+  --teal-900 : #041e1b;
+
+  /* Amber ramp */
+  --amber-50  : #fffbf0;
+  --amber-100 : #fef0c7;
+  --amber-200 : #fcd97a;
+  --amber-300 : #f9c038;
+  --amber-400 : #f0a500;   /* accent / CTA */
+  --amber-500 : #c98900;
+  --amber-600 : #a36e00;
+  --amber-700 : #7a5100;
+  --amber-800 : #523600;
+  --amber-900 : #2b1c00;
+
+  /* Warm neutral ramp */
+  --neutral-0   : #ffffff;
+  --neutral-50  : #faf9f7;   /* page background */
+  --neutral-100 : #f2f0ed;   /* subtle surface */
+  --neutral-150 : #e8e5e1;
+  --neutral-200 : #dedad5;   /* border default */
+  --neutral-300 : #c8c3bc;   /* border emphasis */
+  --neutral-400 : #a9a39b;   /* placeholder text */
+  --neutral-500 : #857f77;
+  --neutral-600 : #635d56;   /* secondary text */
+  --neutral-700 : #48433d;
+  --neutral-800 : #302c27;   /* primary text */
+  --neutral-900 : #1a1714;
+
+  /* Blue — informational */
+  --blue-50  : #eff6ff;
+  --blue-100 : #dbeafe;
+  --blue-400 : #60a5fa;
+  --blue-500 : #3b82f6;
+  --blue-600 : #2563eb;
+  --blue-700 : #1d4ed8;
+  --blue-800 : #1e3a8a;
+
+  /* Green — success */
+  --green-50  : #f0fdf4;
+  --green-100 : #dcfce7;
+  --green-400 : #4ade80;
+  --green-500 : #22c55e;
+  --green-600 : #16a34a;
+  --green-700 : #15803d;
+  --green-800 : #14532d;
+
+  /* Red — danger */
+  --red-50  : #fff1f2;
+  --red-100 : #ffe4e6;
+  --red-400 : #fb7185;
+  --red-500 : #f43f5e;
+  --red-600 : #e11d48;
+  --red-700 : #be123c;
+  --red-800 : #9f1239;
+
+  /* Orange — warning */
+  --orange-50  : #fff7ed;
+  --orange-100 : #ffedd5;
+  --orange-400 : #fb923c;
+  --orange-500 : #f97316;
+  --orange-600 : #ea580c;
+  --orange-700 : #c2410c;
+  --orange-800 : #9a3412;
+
+
+  /* ----------------------------------------------------------
+     Semantic color tokens — light mode
+  ---------------------------------------------------------- */
+
+  /* Backgrounds */
+  --color-bg-page        : var(--neutral-50);
+  --color-bg-surface     : var(--neutral-0);
+  --color-bg-subtle      : var(--neutral-100);
+  --color-bg-muted       : var(--neutral-150);
+  --color-bg-overlay     : rgba(26, 23, 20, 0.45);
+  --color-bg-primary     : var(--teal-500);
+  --color-bg-primary-hover : var(--teal-600);
+  --color-bg-accent      : var(--amber-400);
+  --color-bg-accent-hover: var(--amber-500);
+
+... (truncated)

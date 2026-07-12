@@ -1,0 +1,88 @@
+import type { Config } from 'tailwindcss';
+
+const config: Config = {
+  content: ['./app/**/*.{ts,tsx}', './ui/**/*.{ts,tsx}', './api/**/*.{ts,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        page: 'var(--color-bg-page)',
+        surface: 'var(--color-bg-surface)',
+        subtle: 'var(--color-bg-subtle)',
+        muted: 'var(--color-bg-muted)',
+        primary: 'var(--color-bg-primary)',
+        'primary-hover': 'var(--color-bg-primary-hover)',
+        accent: 'var(--color-bg-accent)',
+        'accent-hover': 'var(--color-bg-accent-hover)',
+        border: 'var(--color-border-default)',
+        'border-strong': 'var(--color-border-strong)',
+        'text-primary': 'var(--color-text-primary)',
+        'text-secondary': 'var(--color-text-secondary)',
+        'text-tertiary': 'var(--color-text-tertiary)',
+        link: 'var(--color-text-link)',
+        'link-hover': 'var(--color-text-link-hover)',
+        teal: {
+          50: 'var(--teal-50)',
+          100: 'var(--teal-100)',
+          200: 'var(--teal-200)',
+          300: 'var(--teal-300)',
+          400: 'var(--teal-400)',
+          500: 'var(--teal-500)',
+          600: 'var(--teal-600)',
+          700: 'var(--teal-700)',
+          800: 'var(--teal-800)',
+          900: 'var(--teal-900)',
+        },
+        amber: {
+          50: 'var(--amber-50)',
+          100: 'var(--amber-100)',
+          200: 'var(--amber-200)',
+          300: 'var(--amber-300)',
+          400: 'var(--amber-400)',
+          500: 'var(--amber-500)',
+          600: 'var(--amber-600)',
+          700: 'var(--amber-700)',
+          800: 'var(--amber-800)',
+          900: 'var(--amber-900)',
+        },
+      },
+      fontFamily: {
+        display: ['var(--font-display)'],
+        ui: ['var(--font-ui)'],
+        mono: ['var(--font-mono)'],
+      },
+      borderRadius: {
+        sm: 'var(--radius-sm)',
+        md: 'var(--radius-md)',
+        lg: 'var(--radius-lg)',
+        xl: 'var(--radius-xl)',
+        '2xl': 'var(--radius-2xl)',
+      },
+      boxShadow: {
+        card: 'var(--shadow-card)',
+        'card-hover': 'var(--shadow-card-hover)',
+        focus: 'var(--shadow-focus)',
+      },
+      spacing: {
+        1: 'var(--space-1)',
+        2: 'var(--space-2)',
+        3: 'var(--space-3)',
+        4: 'var(--space-4)',
+        5: 'var(--space-5)',
+        6: 'var(--space-6)',
+        8: 'var(--space-8)',
+        10: 'var(--space-10)',
+        12: 'var(--space-12)',
+        16: 'var(--space-16)',
+        20: 'var(--space-20)',
+        24: 'var(--space-24)',
+      },
+      maxWidth: {
+        form: 'var(--form-max-width)',
+        card: 'var(--card-max-width)',
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default config;

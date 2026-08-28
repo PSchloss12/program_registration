@@ -9,136 +9,156 @@
    @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap');
    ============================================================ */
 
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap');
+
 :root {
+  /* Typography */
+  --font-display: 'Lora', Georgia, serif;
+  --font-ui: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
 
-  /* ----------------------------------------------------------
-     Typography
-  ---------------------------------------------------------- */
-  --font-display : 'Lora', Georgia, serif;
-  --font-ui      : 'DM Sans', system-ui, sans-serif;
-  --font-mono    : 'JetBrains Mono', 'Fira Code', monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.875rem;
+  --text-3xl: 2.25rem;
+  --text-4xl: 3rem;
 
-  --text-xs   : 0.75rem;    /*  12px */
-  --text-sm   : 0.875rem;   /*  14px */
-  --text-base : 1rem;       /*  16px */
-  --text-md   : 1.125rem;   /*  18px */
-  --text-lg   : 1.25rem;    /*  20px */
-  --text-xl   : 1.5rem;     /*  24px */
-  --text-2xl  : 1.875rem;   /*  30px */
-  --text-3xl  : 2.25rem;    /*  36px */
-  --text-4xl  : 3rem;       /*  48px */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
 
-  --weight-regular  : 400;
-  --weight-medium   : 500;
-  --weight-semibold : 600;
+  --leading-tight: 1.25;
+  --leading-snug: 1.4;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
 
-  --leading-tight   : 1.25;
-  --leading-snug    : 1.4;
-  --leading-normal  : 1.6;
-  --leading-relaxed : 1.75;
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.08em;
 
-  --tracking-tight  : -0.02em;
-  --tracking-normal :  0em;
-  --tracking-wide   :  0.04em;
-  --tracking-wider  :  0.08em;
+  /* Palette */
+  --teal-50: #edf7f6;
+  --teal-100: #cceae6;
+  --teal-200: #99d4cc;
+  --teal-300: #5fb8ad;
+  --teal-400: #2e9d91;
+  --teal-500: #1a8277;
+  --teal-600: #136860;
+  --teal-700: #0e4f49;
+  --teal-800: #093632;
+  --teal-900: #041e1b;
 
+  --amber-50: #fffbf0;
+  --amber-100: #fef0c7;
+  --amber-200: #fcd97a;
+  --amber-300: #f9c038;
+  --amber-400: #f0a500;
+  --amber-500: #c98900;
+  --amber-600: #a36e00;
+  --amber-700: #7a5100;
+  --amber-800: #523600;
+  --amber-900: #2b1c00;
 
-  /* ----------------------------------------------------------
-     Color Palette — light mode
-     Primary   : Deep teal    — trust, clarity, action
-     Accent    : Warm amber   — energy, highlights, CTAs
-     Neutral   : Warm gray    — surfaces, borders, text
-     Semantic  : Success / warning / danger / info
-  ---------------------------------------------------------- */
+  --neutral-0: #ffffff;
+  --neutral-50: #faf9f7;
+  --neutral-100: #f2f0ed;
+  --neutral-150: #e8e5e1;
+  --neutral-200: #dedad5;
+  --neutral-300: #c8c3bc;
+  --neutral-400: #a9a39b;
+  --neutral-500: #857f77;
+  --neutral-600: #635d56;
+  --neutral-700: #48433d;
+  --neutral-800: #302c27;
+  --neutral-900: #1a1714;
 
-  /* Teal ramp */
-  --teal-50  : #edf7f6;
-  --teal-100 : #cceae6;
-  --teal-200 : #99d4cc;
-  --teal-300 : #5fb8ad;
-  --teal-400 : #2e9d91;
-  --teal-500 : #1a8277;   /* primary action */
-  --teal-600 : #136860;
-  --teal-700 : #0e4f49;
-  --teal-800 : #093632;
-  --teal-900 : #041e1b;
+  --blue-50: #eff6ff;
+  --blue-100: #dbeafe;
+  --blue-400: #60a5fa;
+  --blue-500: #3b82f6;
+  --blue-600: #2563eb;
+  --blue-700: #1d4ed8;
+  --blue-800: #1e3a8a;
 
-  /* Amber ramp */
-  --amber-50  : #fffbf0;
-  --amber-100 : #fef0c7;
-  --amber-200 : #fcd97a;
-  --amber-300 : #f9c038;
-  --amber-400 : #f0a500;   /* accent / CTA */
-  --amber-500 : #c98900;
-  --amber-600 : #a36e00;
-  --amber-700 : #7a5100;
-  --amber-800 : #523600;
-  --amber-900 : #2b1c00;
+  --green-50: #f0fdf4;
+  --green-100: #dcfce7;
+  --green-400: #4ade80;
+  --green-500: #22c55e;
+  --green-600: #16a34a;
+  --green-700: #15803d;
+  --green-800: #14532d;
 
-  /* Warm neutral ramp */
-  --neutral-0   : #ffffff;
-  --neutral-50  : #faf9f7;   /* page background */
-  --neutral-100 : #f2f0ed;   /* subtle surface */
-  --neutral-150 : #e8e5e1;
-  --neutral-200 : #dedad5;   /* border default */
-  --neutral-300 : #c8c3bc;   /* border emphasis */
-  --neutral-400 : #a9a39b;   /* placeholder text */
-  --neutral-500 : #857f77;
-  --neutral-600 : #635d56;   /* secondary text */
-  --neutral-700 : #48433d;
-  --neutral-800 : #302c27;   /* primary text */
-  --neutral-900 : #1a1714;
+  --red-50: #fff1f2;
+  --red-100: #ffe4e6;
+  --red-400: #fb7185;
+  --red-500: #f43f5e;
+  --red-600: #e11d48;
+  --red-700: #be123c;
+  --red-800: #9f1239;
 
-  /* Blue — informational */
-  --blue-50  : #eff6ff;
-  --blue-100 : #dbeafe;
-  --blue-400 : #60a5fa;
-  --blue-500 : #3b82f6;
-  --blue-600 : #2563eb;
-  --blue-700 : #1d4ed8;
-  --blue-800 : #1e3a8a;
+  --orange-50: #fff7ed;
+  --orange-100: #ffedd5;
+  --orange-400: #fb923c;
+  --orange-500: #f97316;
+  --orange-600: #ea580c;
+  --orange-700: #c2410c;
+  --orange-800: #9a3412;
 
-  /* Green — success */
-  --green-50  : #f0fdf4;
-  --green-100 : #dcfce7;
-  --green-400 : #4ade80;
-  --green-500 : #22c55e;
-  --green-600 : #16a34a;
-  --green-700 : #15803d;
-  --green-800 : #14532d;
-
-  /* Red — danger */
-  --red-50  : #fff1f2;
-  --red-100 : #ffe4e6;
-  --red-400 : #fb7185;
-  --red-500 : #f43f5e;
-  --red-600 : #e11d48;
-  --red-700 : #be123c;
-  --red-800 : #9f1239;
-
-  /* Orange — warning */
-  --orange-50  : #fff7ed;
-  --orange-100 : #ffedd5;
-  --orange-400 : #fb923c;
-  --orange-500 : #f97316;
-  --orange-600 : #ea580c;
-  --orange-700 : #c2410c;
-  --orange-800 : #9a3412;
-
-
-  /* ----------------------------------------------------------
-     Semantic color tokens — light mode
-  ---------------------------------------------------------- */
-
-  /* Backgrounds */
-  --color-bg-page        : var(--neutral-50);
-  --color-bg-surface     : var(--neutral-0);
-  --color-bg-subtle      : var(--neutral-100);
-  --color-bg-muted       : var(--neutral-150);
-  --color-bg-overlay     : rgba(26, 23, 20, 0.45);
-  --color-bg-primary     : var(--teal-500);
-  --color-bg-primary-hover : var(--teal-600);
-  --color-bg-accent      : var(--amber-400);
+  /* Semantic tokens */
+  --color-bg-page: var(--neutral-50);
+  --color-bg-surface: var(--neutral-0);
+  --color-bg-subtle: var(--neutral-100);
+  --color-bg-muted: var(--neutral-150);
+  --color-bg-overlay: rgba(26, 23, 20, 0.45);
+  --color-bg-primary: var(--teal-500);
+  --color-bg-primary-hover: var(--teal-600);
+  --color-bg-accent: var(--amber-400);
   --color-bg-accent-hover: var(--amber-500);
+  --color-bg-success: var(--green-50);
+  --color-bg-warning: var(--orange-50);
+  --color-bg-danger: var(--red-50);
+  --color-bg-info: var(--blue-50);
 
-... (truncated)
+  --color-border-default: var(--neutral-200);
+  --color-border-strong: var(--neutral-300);
+  --color-border-focus: var(--teal-400);
+
+  --color-text-primary: var(--neutral-800);
+  --color-text-secondary: var(--neutral-600);
+  --color-text-tertiary: var(--neutral-500);
+  --color-text-on-primary: var(--neutral-0);
+  --color-text-link: var(--teal-600);
+  --color-text-link-hover: var(--teal-700);
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+
+  --shadow-card: 0 12px 28px rgba(18, 30, 38, 0.08);
+  --shadow-card-hover: 0 18px 36px rgba(18, 30, 38, 0.12);
+  --shadow-focus: 0 0 0 3px rgba(46, 157, 145, 0.25);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  --form-max-width: 27rem;
+  --card-max-width: 52rem;
+}
+ /* (truncated) */

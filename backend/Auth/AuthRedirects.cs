@@ -1,4 +1,5 @@
-using ProgramRegistration.Backend.Routes;
+using ProgramRegistration.Backend.Application.Navigation;
+using ProgramRegistration.Backend.Domain.Identity;
 
 namespace ProgramRegistration.Backend.Auth;
 
@@ -6,38 +7,21 @@ public static class AuthRedirects
 {
     public static bool IsStaffRole(string? role)
     {
-        return role is "platform_admin" or "org_admin" or "org_staff";
+        return ProfileRole.IsStaff(role);
     }
 
     public static string GetRoleHomePath(string? role)
     {
-        return IsStaffRole(role) ? AppRoutes.StaffDashboard : AppRoutes.RegistrantOnboarding;
+        return AuthRedirectPolicy.GetRoleHomePath(role);
     }
 
     public static string SanitizeNextPath(string? nextPath, string fallback)
     {
-        if (string.IsNullOrWhiteSpace(nextPath))
-        {
-            return fallback;
-        }
-
-        if (!nextPath.StartsWith('/'))
-        {
-            return fallback;
-        }
-
-        if (nextPath.StartsWith("//", StringComparison.Ordinal))
-        {
-            return fallback;
-        }
-
-        return nextPath;
+        return AuthRedirectPolicy.SanitizeNextPath(nextPath, fallback);
     }
 
     public static string GetDefaultRedirectForPath(string pathname)
     {
-        return pathname.StartsWith("/staff", StringComparison.Ordinal)
-            ? AppRoutes.StaffDashboard
-            : AppRoutes.RegistrantOnboarding;
+        return AuthRedirectPolicy.GetDefaultRedirectForPath(pathname);
     }
 }

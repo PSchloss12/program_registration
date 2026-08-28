@@ -1,4 +1,6 @@
 .env
+.env.local
+.env.*.local
 .github
 docs/
 deploy/
@@ -6,6 +8,19 @@ node_modules/
 *temp*
 .copilot-tracking
 .next/
+out/
+.vs/
+.idea/
+*.user
+*.suo
+*.swp
+*.tmp
+*.log
+.DS_Store
+tsconfig.tsbuildinfo
+backend/bin/
+backend/obj/
+backend/wwwroot/_next/
 .vscode/
 app/
 ui/

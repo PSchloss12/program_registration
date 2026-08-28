@@ -1,4 +1,4 @@
-import { sanitizeNextPath } from '@/frontend/services/auth';
+import { localSanitizeNextPath } from '@/frontend/services/auth';
 
 export type InviteAcceptanceDraft = {
   token: string;
@@ -23,5 +23,5 @@ export function buildInviteAcceptanceDraft(input: InviteAcceptanceDraft) {
 }
 
 export function getInviteSuccessPath(nextPath: string | null | undefined) {
-  return sanitizeNextPath(nextPath, '/staff/accept-invite');
+  return localSanitizeNextPath(nextPath, '/staff/accept-invite');
 }
